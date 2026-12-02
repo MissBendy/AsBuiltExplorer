@@ -5,7 +5,7 @@
 
 ; This can be overridden by command line arg: /DMyAppVersion="1.2.3"
 #ifndef MyAppVersion
-  #define MyAppVersion "2.1.0.1"
+  #define MyAppVersion "2.1.1.0"
 #endif
 
 [Setup]
@@ -36,6 +36,8 @@ Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{
 [Files]
 Source: "bin\Release\{#MyAppExeName}"; DestDir: "{app}"; Flags: ignoreversion
 Source: "bin\Release\*.dll"; DestDir: "{app}"; Flags: ignoreversion
+Source: "bin\Release\Help\*"; DestDir: "{app}\Help"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "bin\Release\Resources\*"; DestDir: "{app}\Resources"; Flags: ignoreversion recursesubdirs createallsubdirs
 Source: "bin\Release\AsBuiltData\*"; DestDir: "{app}\AsBuiltData"; Flags: ignoreversion recursesubdirs createallsubdirs
 Source: "bin\Release\CustomCSV\*"; DestDir: "{app}\CustomCSV"; Flags: ignoreversion recursesubdirs createallsubdirs
 Source: "bin\Release\x86\*"; DestDir: "{app}\x86"; Flags: ignoreversion recursesubdirs createallsubdirs
@@ -55,6 +57,9 @@ Name: "{autodesktop}\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"; Tasks: de
 
 [Run]
 Filename: "{app}\{#MyAppExeName}"; Description: "{cm:LaunchProgram,{#MyAppName}}"; Flags: nowait postinstall skipifsilent
+
+
+
 
 
 

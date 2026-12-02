@@ -2207,7 +2207,7 @@ namespace AsBuiltExplorer
             // 
             this.pbSettings.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
             this.pbSettings.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.pbSettings.ImageLocation = "Resources\\settings_icon.png";
+            this.pbSettings.ImageLocation = System.IO.Path.Combine(Application.StartupPath, "Resources", "settings_icon.png");
             this.pbSettings.Location = new System.Drawing.Point(135, 615);
             this.pbSettings.Name = "pbSettings";
             this.pbSettings.Size = new System.Drawing.Size(52, 52);
